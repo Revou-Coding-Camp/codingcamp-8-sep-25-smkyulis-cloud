@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Yulistyo Wahyudin</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body>
+    <header class="main-header p-[8px]">
+      <div class="logo-icon"></div>
+      <button
+        id="hamburger-btn"
+        class="md:hidden text-white p-2 border rounded"
+      >
+        &#9776;
+      </button>
+      <nav id="nav-menu" class="hidden md:flex">
+        <ul class="flex flex-col md:flex-row gap-2">
+          <li><a class="border p-[8px] rounded block" href="#home">Home</a></li>
+          <li>
+            <a class="border p-[8px] rounded block" href="#profile"
+              >Our Profile</a
+            >
+          </li>
+          <li>
+            <a class="border p-[8px] rounded block" href="#portfolio"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a class="border p-[8px] rounded block" href="#message-us"
+              >Message Us</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        id="home"
+        class="min-h-screen flex flex-col items-center justify-center"
+      >
+        <h1 class="text-4xl font-bold fade-in">
+          Welcome
+          <span id="welcome-user" class="text-blue-600">Yulistyo Wahyudin</span
+          >!
+        </h1>
+        <img src="Profil.png" alt="Foto Profil" class="my-6" />
+        <h2>Nama Lengkap</h2>
+        <p>
+          Nama saya adalah <strong>Yulistyo Wahyudin</strong>. Saya adalah siswa
+          kelas <strong>XI</strong> di <strong>SMKTHP</strong>.
+        </p>
+        <h2>Tentang Saya</h2>
+        <p>
+          Saya suka belajar hal-hal baru, terutama dalam bidang teknologi dan
+          komputer. Saya juga tertarik dalam membuat website dan desain grafis.
+          Di waktu luang, saya senang membaca, bermain game, atau menonton film.
+        </p>
+        <h2>Informasi Kontak</h2>
+        <ul>
+          <li>Email: numpangwifi709@email.com</li>
+          <li>No HP: 082139930366</li>
+        </ul>
+      </section>
+
+      <section
+        id="profile"
+        class="min-h-screen flex flex-col items-center justify-center px-4 bg-gray-50 text-gray-800"
+      >
+        <h2 class="text-3xl font-semibold mb-4">Our Profile</h2>
+        <div class="max-w-2xl space-y-6 text-lg">
+          <div>
+            <h3 class="text-2xl font-semibold mb-2">Tentang Saya</h3>
+            <p>
+              Saya adalah siswa dari <strong>SMK THP</strong> jurusan yang
+              berkaitan dengan teknologi. Saat ini saya berada di kelas
+              <strong>XI</strong>. Di sekolah, saya banyak belajar tentang
+              pengembangan perangkat lunak, jaringan komputer.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold mb-2">Hobi</h3>
+            <ul class="list-disc ml-6">
+              <li>Membuat website dan belajar pemrograman</li>
+              <li>Bermain Gitar</li>
+              <li>Membaca buku teknologi atau artikel online</li>
+              <li>Bermain game dan menonton film</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold mb-2">Visi dan Misi</h3>
+            <p>
+              <strong>Visi:</strong> Menjadi pribadi yang unggul dalam bidang
+              teknologi dan mampu memberikan kontribusi positif melalui
+              pengembangan digital.
+            </p>
+            <p><strong>Misi:</strong></p>
+            <ul class="list-decimal ml-6">
+              <li>
+                Terus belajar dan mengembangkan kemampuan di bidang teknologi.
+              </li>
+              <li>
+                Berpartisipasi aktif dalam proyek IT di sekolah atau luar
+                sekolah.
+              </li>
+              <li>Membantu teman atau komunitas dalam hal teknologi.</li>
+              <li>Mempersiapkan diri untuk dunia kerja dan studi lanjutan.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+     <section id="portfolio" class="min-h-screen flex flex-col items-center justify-center px-4 bg-gray-100 text-gray-800">
+  <h2 class="text-3xl font-semibold mb-8">Portfolio</h2>
+  <div class="grid gap-8 max-w-4xl w-full sm:grid-cols-2 lg:grid-cols-3">
+    
+    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+      <h3 class="text-xl font-bold mb-2">Website Profil Sekolah</h3>
+      <p class="text-sm mb-4">Website yang dibuat dengan HTML, CSS, JavaScript, dan Tailwind. Menampilkan informasi sekolah secara responsif dan profesional.</p>
+      <a href="#" class="text-indigo-600 hover:underline">Lihat Detail</a>
+    </div>
+
+    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+      <h3 class="text-xl font-bold mb-2">Lab Pentest Lokal</h3>
+      <p class="text-sm mb-4">Nmap dan SQLMap untuk simulasi keamanan jaringan dan pembelajaran penetration testing.</p>
+      <a href="#" class="text-indigo-600 hover:underline">Lihat Detail</a>
+    </div>
+
+    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+      <h3 class="text-xl font-bold mb-2">Desain Responsif</h3>
+      <p class="text-sm mb-4">Menggunakan Tailwind CSS untuk membuat layout yang responsif dan optimal pada perangkat mobile dan desktop.</p>
+      <a href="#" class="text-indigo-600 hover:underline">Lihat Detail</a>
+    </div>
+
+    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow duration-300">
+      <h3 class="text-xl font-bold mb-2">Database Praktikum</h3>
+      <p class="text-sm mb-4">Implementasi ERD dan query SQL di MariaDB/XAMPP sesuai instruksi guru untuk pengelolaan data yang efektif.</p>
+      <a href="#" class="text-indigo-600 hover:underline">Lihat Detail</a>
+    </div>
+
+  </div>
+</section>
+
+
+      <section id="message-us" class="py-16 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+          <h2 class="text-3xl font-semibold text-center mb-10 text-indigo-700">
+            Message Us
+          </h2>
+          <div class="grid md:grid-cols-2 gap-10">
+            <form id="contact-form" class="bg-indigo-50 p-6 rounded-lg shadow">
+              <div class="mb-4">
+                <label for="name" class="block mb-2 font-semibold">Nama:</label>
+                <input type="text" id="name" />
+              </div>
+              <div class="mb-4">
+                <label for="dob" class="block mb-2 font-semibold"
+                  >Tanggal Lahir:</label
+                >
+                <input type="date" id="dob" />
+              </div>
+              <div class="mb-4">
+                <label class="block mb-2 font-semibold">Jenis Kelamin:</label>
+                <input type="radio" name="gender" value="Laki-laki" /> Laki-laki
+                <input
+                  type="radio"
+                  name="gender"
+                  value="Perempuan"
+                  class="ml-4"
+                />
+                Perempuan
+              </div>
+              <div class="mb-4">
+                <label for="message" class="block mb-2 font-semibold"
+                  >Pesan:</label
+                >
+                <textarea id="message" rows="4"></textarea>
+              </div>
+              <button type="button" onclick="validateForm();">Submit</button>
+            </form>
+            <div id="output" class="bg-indigo-50 p-6 rounded-lg shadow">
+              <p>
+                <strong>Current time:</strong> <span id="current-time">-</span>
+              </p>
+              <p><strong>Nama:</strong> <span id="out-name">-</span></p>
+              <p><strong>Tanggal Lahir:</strong> <span id="out-dob">-</span></p>
+              <p>
+                <strong>Jenis Kelamin:</strong> <span id="out-gender">-</span>
+              </p>
+              <p><strong>Pesan:</strong> <span id="out-message">-</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="text-center p-[16px] bg-gray-200">
+        &copy; 2025 Yulistyo Wahyudin. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
